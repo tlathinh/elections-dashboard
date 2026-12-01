@@ -1,0 +1,7 @@
+{
+  "VoilaConfiguration": {
+    "show_tracebacks": true,
+    "progressive_rendering": true,
+    "multi_kernel_manager_class": "jupyter_server.services.kernels.kernelmanager.MappingKernelManager"
+  }
+}
