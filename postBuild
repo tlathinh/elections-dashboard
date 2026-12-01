@@ -1,0 +1,13 @@
+#!/bin/bash
+mkdir -p ~/.jupyter
+cat > ~/.jupyter/jupyter_server_config.json <<'EOF'
+{
+  "ServerApp": {
+    "kernel_manager_class": "jupyter_server.services.kernels.kernelmanager.MappingKernelManager"
+  },
+  "VoilaConfiguration": {
+    "show_tracebacks": true,
+    "progressive_rendering": true
+  }
+}
+EOF
